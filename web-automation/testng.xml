@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name=" Automation Suite" parallel="methods" thread-count="5">
+    
+    <parameter name="browsers" value="chrome"/> 
+    
+    <test name="SmokeRun">
+        <groups>
+            <run>
+                <exclude name="smoke"/> 
+            </run>
+        </groups>
+        <packages>
+            <package name="com.mycompany.tests.*"/>
+        </packages>
+    </test>
+
+    <test name="SanityRun">
+        <groups>
+            <run>
+                <exclude name="sanity"/> 
+            </run>
+        </groups>
+        <packages>
+            <package name="com.mycompany.tests.*"/>
+        </packages>
+    </test>
+
+    <test name="RegressionRun">
+        <groups>
+            <run>
+                <include name="smoke"/>
+                <include name="sanity"/> 
+                <include name="regression"/> 
+            </run>
+        </groups>
+        <packages>
+            <package name="com.mycompany.tests.*"/>
+        </packages>
+    </test>
+    
+</suite>

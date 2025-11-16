@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Sanity Test Suite" thread-count="3" parallel="tests">
+    <parameter name="browsers" value="chrome"/>
+
+    <test name="Sanity Test - Critical Paths">
+        <groups>
+            <run>
+                <include name="sanity"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.mycompany.tests.*"/>
+        </packages>
+    </test>
+</suite>
