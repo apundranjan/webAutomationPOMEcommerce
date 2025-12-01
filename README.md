@@ -160,6 +160,10 @@ Using Maven:
 
 mvn test -DsuiteXmlFile=regression.xml
 
+Framework STructure:
+ <img width="745" height="447" alt="image" src="https://github.com/user-attachments/assets/10f5674e-0110-4951-a32b-f508f8fb86ee" />
+
+
 
 
 Using IDE (IntelliJ/Eclipse):
